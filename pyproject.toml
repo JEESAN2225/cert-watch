@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cert-watch"
+version = "1.0.0"
+description = "Read-only TLS certificate check for PEM files, directories (Let's Encrypt) and live hosts: expiry, name mismatch, trust, weak key or signature. No dependencies."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Jeesan Tolentinu" }]
+requires-python = ">=3.8"
+dependencies = []
+keywords = ["tls", "ssl", "certificate", "x509", "letsencrypt", "monitoring", "sysadmin"]
+classifiers = [
+  "Environment :: Console",
+  "Intended Audience :: System Administrators",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Topic :: System :: Systems Administration",
+]
+
+[project.urls]
+Homepage = "https://github.com/JEESAN2225/cert-watch"
+Issues = "https://github.com/JEESAN2225/cert-watch/issues"
+
+[project.scripts]
+cert-watch = "certwatch.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
